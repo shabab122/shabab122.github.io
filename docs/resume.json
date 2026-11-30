@@ -1,0 +1,119 @@
+{
+  "name": "Shabab Ahmed",
+  "phone": "+8801612317044",
+  "location": "Dhaka, Bangladesh",
+  "email": "imshababahmed@gmail.com",
+  "website": "https://shabab122.github.io/",
+  "github": "https://github.com/shabab122",
+  "linkedin": "https://www.linkedin.com/in/shababahmed01/",
+  "headline": "Full Stack Development | AI Integration",
+  "education": [
+    {
+      "institution": "United International University",
+      "degree": "B.Sc. in Computer Science and Engineering",
+      "period": "2023 - Present",
+      "result": "CGPA: 3.62/4.00 (through 10th trimester)"
+    },
+    {
+      "institution": "Milestone College",
+      "degree": "Higher Secondary Certificate in Science",
+      "period": "2020 - 2022",
+      "result": "GPA: 5.00/5.00"
+    }
+  ],
+  "problem_solving": [
+    {
+      "label": "Codeforces (shabab_sa)",
+      "url": "https://codeforces.com/profile/shabab_sa",
+      "detail": "Specialist | Max rating: 1446 | 242 problems solved"
+    },
+    {
+      "label": "LeetCode (Shabab01)",
+      "url": "https://leetcode.com/u/Shabab01/",
+      "detail": "274 solved: 111 easy, 143 medium, 20 hard"
+    }
+  ],
+  "tools": [
+    [
+      "Languages",
+      "C, C++, Python, Java, JavaScript, PHP"
+    ],
+    [
+      "Frontend",
+      "HTML, CSS, Tailwind CSS, React"
+    ],
+    [
+      "Backend",
+      "Node.js, Express.js, REST APIs, WebSockets, Prisma ORM"
+    ],
+    [
+      "Databases",
+      "MySQL, PostgreSQL, MongoDB, ChromaDB"
+    ],
+    [
+      "AI and Algorithms",
+      "Machine learning, LLMs, RAG, Streamlit, graph search"
+    ],
+    [
+      "Tools",
+      "Git, GitHub, Gitea, Docker"
+    ]
+  ],
+  "projects": [
+    {
+      "title": "Angar Kitchen",
+      "repo": "Angar",
+      "description": "Multi-branch restaurant platform with QR table ordering, staff workspaces, inventory, billing, live order updates and a local Ollama menu assistant.",
+      "technologies": "React, JavaScript, Node.js, Express.js, MongoDB, Docker, Ollama"
+    },
+    {
+      "title": "GariSeba",
+      "repo": "Gariseba",
+      "description": "Bilingual roadside assistance app with service requests, technician assignment, private tracking, appointments, PDF bills and optional AI vehicle guidance.",
+      "technologies": "React, Tailwind CSS, Node.js, Express.js, MongoDB"
+    },
+    {
+      "title": "NextHire",
+      "repo": "module-26-assignment",
+      "description": "Job portal and career network with searchable jobs, saved listings, candidate applications, recruiter dashboards and profile connections.",
+      "technologies": "React, Zustand, Node.js, Express.js, MongoDB"
+    },
+    {
+      "title": "GitStack",
+      "repo": "GitStack",
+      "description": "Git learning platform with custom missions, isolated Docker terminals, Gitea team repositories, repository-based assessment and XP tracking.",
+      "technologies": "Node.js, Express.js, PostgreSQL, Prisma ORM, Docker, Gitea, WebSockets"
+    },
+    {
+      "title": "Norda E-commerce",
+      "repo": "Norda",
+      "description": "Full-stack storefront with product filters, a stock-aware cart, checkout, order tracking, invoices and separate customer and administrator workflows.",
+      "technologies": "JavaScript, Node.js, Express.js, MongoDB, Mongoose"
+    },
+    {
+      "title": "PDF RAG Study Assistant",
+      "repo": "Pdf-Rag-Study-Assistant",
+      "description": "PDF question-answering assistant using semantic retrieval and grounded Banglish answers with source-page references through a web UI and CLI.",
+      "technologies": "Python, Streamlit, ChromaDB, Sentence Transformers, pypdf, Groq API"
+    },
+    {
+      "title": "SpeechBot",
+      "repo": "speechbot",
+      "description": "Browser text-to-speech studio with multilingual device voices, playback controls, dictation, saved scripts and text import/export.",
+      "technologies": "HTML, CSS, JavaScript, Web Speech API"
+    },
+    {
+      "title": "CarePulse Healthcare Management System",
+      "repo": "CarePulse",
+      "description": "Role-based healthcare platform with wellness assessments, saved result history, specialist conversations, account management and session authentication.",
+      "technologies": "JavaScript, Node.js, Express.js, MongoDB, Mongoose, Docker"
+    },
+    {
+      "title": "Pac-Man AI Project",
+      "repo": "Pac-Man",
+      "description": "Visual pathfinding lab comparing BFS, DFS, UCS, Dijkstra and A* through autonomous gameplay, adaptive ghosts, algorithm benchmarks and replay tools.",
+      "technologies": "Python, Pygame, graph search algorithms"
+    }
+  ]
+}
+

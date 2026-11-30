@@ -1,10 +1,12 @@
 # Attribution
 
-- Original portrait and current `Shabab_Ahmed_Resume(Short).pdf`: preserved from the current repository source.
+- Original portrait: preserved from the supplied repository source.
+- `Shabab_Ahmed_Resume.pdf`: updated from the supplied resume with the user's corrected education result, verified programming-profile statistics and public project descriptions. Liberation Sans fonts are embedded; their license is in `docs/resume-fonts/LICENSE.txt`.
 - Full-name branding, project illustrations, social image, and inline interface icons: vector artwork created for this portfolio. The project illustrations are conceptual covers, not screenshots.
 - Codeforces and LeetCode marks identify the linked programming platforms; their brands belong to their respective owners.
 - Manrope and DM Mono: distributed under the SIL Open Font License 1.1. The original licenses are included in `assets/fonts/OFL-Manrope.txt` and `assets/fonts/OFL-DMMono.txt`.
-- Project descriptions: based on the public repositories and READMEs at https://github.com/shabab122, reviewed on 1 October 2026.
+- New project descriptions and renamed repository links: based on public repositories and READMEs at https://github.com/shabab122, reviewed on 30 November 2026. Existing project descriptions were retained.
+- New Angar Kitchen, GariSeba, NextHire and SpeechBot illustrations: conceptual SVG covers created to match the existing portfolio; they are not application screenshots.
 
 
 ## Full-name branding — 26 October 2026

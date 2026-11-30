@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+<rect width="800" height="440" fill="#e0eafa"/><circle cx="720" cy="30" r="240" fill="#cbdcfa"/><circle cx="30" cy="470" r="210" fill="#d0def5"/>
+<text x="55" y="181" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#24436f">nexthire</text>
+<text x="59" y="221" font-family="Arial,sans-serif" font-size="18" fill="#527297">discover. apply. connect.</text>
+<g transform="translate(460 96)"><rect x="20" y="20" width="230" height="255" rx="22" fill="#bfd1ed"/><rect width="230" height="255" rx="22" fill="#f7faff" stroke="#698bc0" stroke-width="3"/>
+<rect x="27" y="27" width="57" height="57" rx="15" fill="#cfddf3"/><path d="M41 47h29v22H41zM48 47v-7h15v7" fill="none" stroke="#3d63a2" stroke-width="3"/>
+<rect x="103" y="35" width="102" height="12" rx="5" fill="#7292c1"/><rect x="103" y="58" width="79" height="10" rx="5" fill="#c6d6ec"/>
+<rect x="27" y="113" width="177" height="10" rx="5" fill="#c6d6ec"/><rect x="27" y="136" width="151" height="10" rx="5" fill="#c6d6ec"/>
+<rect x="27" y="180" width="177" height="43" rx="10" fill="#416caa"/><text x="80" y="207" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">APPLY</text></g>
+<text x="59" y="361" font-family="Arial,sans-serif" font-size="12" fill="#527297">REACT / ZUSTAND / EXPRESS / MONGODB</text></svg>
+

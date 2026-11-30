@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+<rect width="800" height="440" fill="#deede8"/><circle cx="720" cy="20" r="240" fill="#c8e1d6"/><circle cx="25" cy="470" r="210" fill="#cfe5dc"/>
+<text x="55" y="181" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#194b3c">gariseba</text>
+<text x="59" y="221" font-family="Arial,sans-serif" font-size="18" fill="#487565">request. track. get moving.</text>
+<g fill="none" stroke="#5d9b82" stroke-width="4" stroke-linecap="round"><path d="M485 311h60c75 0 40-137 128-137h29" stroke-dasharray="9 12"/></g>
+<g transform="translate(459 210)"><path d="m18 45 18-39h111l28 39 15 9v49H0V57z" fill="#f4faf7" stroke="#397b5c" stroke-width="4"/><path d="M43 16h94l21 32H29z" fill="#a9d3c1"/>
+<circle cx="35" cy="104" r="19" fill="#275a46"/><circle cx="158" cy="104" r="19" fill="#275a46"/><circle cx="35" cy="104" r="8" fill="#e4f1e9"/><circle cx="158" cy="104" r="8" fill="#e4f1e9"/></g>
+<path d="M690 98c-25 0-45 19-45 44 0 32 45 67 45 67s45-35 45-67c0-25-20-44-45-44z" fill="#efb25c" stroke="#bc8b3f" stroke-width="3"/><circle cx="690" cy="142" r="14" fill="#fff7e8"/>
+<text x="59" y="361" font-family="Arial,sans-serif" font-size="12" fill="#487565">REACT / TAILWIND / EXPRESS / MONGODB</text></svg>
+
