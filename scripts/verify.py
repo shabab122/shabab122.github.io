@@ -8,7 +8,6 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED = ['Angar','Gariseba','module-26-assignment','speechbot','GitStack','Norda','Pdf-Rag-Study-Assistant','CarePulse','Pac-Man','Campus-Evacuation-Planner']
 
 
 class Page(HTMLParser):
@@ -50,8 +49,17 @@ def verify(directory):
         errors.append('Duplicate HTML IDs')
     if page.sections != ['about','problem-solving','tools','projects','education','contact']:
         errors.append(f'Unexpected section order: {page.sections}')
-    if page.projects != EXPECTED:
-        errors.append(f'Unexpected featured repository order: {page.projects}')
+    # Project names, order and count are editable portfolio content.
+    if not page.projects:
+        errors.append('No featured projects found')
+    invalid_projects = [repo for repo in page.projects if not isinstance(repo, str)
+                        or not re.fullmatch(r'[A-Za-z0-9_.-]+', repo)
+                        or repo in ('.', '..')]
+    if invalid_projects:
+        errors.append(f'Invalid featured repository name: {invalid_projects}')
+    repository_names = [repo.casefold() for repo in page.projects if isinstance(repo, str)]
+    if len(repository_names) != len(set(repository_names)):
+        errors.append('Duplicate featured repositories')
     if page.canonical != 'https://shabab122.github.io/':
         errors.append('Canonical URL is incorrect')
     if re.search('expected graduation', text, re.I):
@@ -86,7 +94,7 @@ def verify(directory):
             errors.append('JavaScript is not fingerprinted')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'PASS: {directory.name}; {len(EXPECTED)} featured projects; correct section order; all local paths and anchors; deployment metadata.')
+    print(f'PASS: {directory.name}; {len(page.projects)} featured projects; correct section order; all local paths and anchors; deployment metadata.')
 
 
 if __name__ == '__main__':
