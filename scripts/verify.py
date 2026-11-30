@@ -8,7 +8,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPECTED = ['GitStack','Ecommerce_Web_Project','Pdf-Rag-Study-Assistant','CarePulse-Healthcare-Management-System','Pac-Man-AI-Project','Campus-Evacuation-Planner']
+EXPECTED = ['Angar','Gariseba','module-26-assignment','speechbot','GitStack','Norda','Pdf-Rag-Study-Assistant','CarePulse','Pac-Man','Campus-Evacuation-Planner']
 
 
 class Page(HTMLParser):
@@ -86,7 +86,7 @@ def verify(directory):
             errors.append('JavaScript is not fingerprinted')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'PASS: {directory.name}; six featured projects; correct section order; all local paths and anchors; deployment metadata.')
+    print(f'PASS: {directory.name}; {len(EXPECTED)} featured projects; correct section order; all local paths and anchors; deployment metadata.')
 
 
 if __name__ == '__main__':
