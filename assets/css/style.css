@@ -255,3 +255,21 @@ html[data-theme=dark]{color-scheme:dark;--bg:#141613;--surface:#1c1f1a;--soft:#2
   .hero h1 { font-size: 32px; letter-spacing: -1.3px; }
   .hero-portrait { max-width: 210px; }
 }
+
+/* ---- Project clusters (same numbered-group style as the Tools section) ---- */
+.project-clusters{display:grid;gap:0}
+.project-cluster+.project-cluster{margin-top:58px}
+.cluster-head{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:18px;border-top:1px solid var(--line);padding-top:22px;margin-bottom:26px}
+.cluster-number{font:11px var(--mono);color:var(--accent);padding-bottom:6px}
+.cluster-head h3{margin:0;font-size:22px;font-weight:650;letter-spacing:-.6px;line-height:1.3}
+.cluster-head p{margin:4px 0 0;font-size:13px;line-height:1.7;color:var(--muted);max-width:560px}
+.cluster-count{font:10px var(--mono);color:var(--faint);padding-bottom:6px;white-space:nowrap}
+@media(max-width:680px){.project-cluster+.project-cluster{margin-top:44px}.cluster-head{grid-template-columns:auto 1fr;row-gap:6px}.cluster-count{grid-column:2;padding-bottom:0}.cluster-head h3{font-size:19px}.cluster-head p{font-size:12px}}
+
+/* ---- Architecture diagram covers: diagram on top, caption bar below ---- */
+.project-card .project-cover{display:flex;flex-direction:column;aspect-ratio:auto;background:#0e1218}
+.project-card .project-cover>img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:#0e1218}
+.project-card .cover-tag{position:static;left:auto;top:auto;width:100%;border:0;border-top:1px solid #272d37;border-radius:0;background:#12161d;color:#c8ccd2;padding:10px 54px 10px 16px;font:10px var(--mono);backdrop-filter:none}
+.project-card .cover-arrow{top:auto;bottom:5px;right:12px;width:26px;height:26px}
+.project-card .cover-arrow .icon{width:13px;height:13px}
+@media print{.cluster-head{break-after:avoid}.project-cluster{break-inside:auto}}

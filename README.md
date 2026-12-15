@@ -5,6 +5,12 @@
 
 A static portfolio with local fonts, light/dark themes, responsive navigation, live coding-profile statistics, and an automatic GitHub Pages build. No npm installation, API key, or application server is needed.
 
+## 15 December 2026 update
+
+- Replaced the AI-generated project cover images with simple dark architecture diagrams (actors, client, API, data stores and services) based on each repository's README class diagram, with the method lists removed.
+- Grouped the projects into three numbered clusters, matching the grouped style of the Tools section: **Full-stack web platforms**, **Developer & browser tools** and **AI & algorithms**.
+- `scripts/gen_project_diagrams.py <output-dir>` regenerates the diagrams.
+
 ## 30 November 2026 update
 
 - Education: **CGPA 3.62 / 4.00 (through 10th trimester)**.

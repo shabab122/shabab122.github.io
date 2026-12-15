@@ -1,10 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
-<rect width="800" height="440" fill="#f2e2ee"/><circle cx="720" cy="20" r="240" fill="#e7cde0"/><circle cx="35" cy="470" r="210" fill="#e9d3e4"/>
-<text x="55" y="181" font-family="Arial,sans-serif" font-size="51" font-weight="700" letter-spacing="-2" fill="#683a60">speechbot</text>
-<text x="59" y="221" font-family="Arial,sans-serif" font-size="18" fill="#916887">type. listen. make it yours.</text>
-<g transform="translate(487 91)"><rect x="8" y="45" width="207" height="172" rx="45" fill="#fff7fd" stroke="#a5789b" stroke-width="4"/><path d="M111 45V17" stroke="#a5789b" stroke-width="5"/><circle cx="111" cy="13" r="9" fill="#b993af"/>
-<rect x="37" y="79" width="151" height="78" rx="22" fill="#e0bed6"/><circle cx="80" cy="115" r="11" fill="#71496b"/><circle cx="146" cy="115" r="11" fill="#71496b"/>
-<path d="M83 185q28 21 57 0" fill="none" stroke="#a5789b" stroke-width="5" stroke-linecap="round"/>
-<g fill="none" stroke="#aa79a0" stroke-width="5" stroke-linecap="round"><path d="M-21 110v38M-35 120v18M240 110v38M254 120v18M48 253v-14M68 266v-39M88 278v-63M108 265v-37M128 277v-60M148 266v-39M168 253v-14"/></g></g>
-<text x="59" y="361" font-family="Arial,sans-serif" font-size="12" fill="#916887">HTML / CSS / JAVASCRIPT / WEB SPEECH API</text></svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 400" width="800" height="400" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>SpeechBot architecture</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c8ccd2" stroke-width="1.5"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="14" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+</defs>
+<rect width="800" height="440" fill="#0e1218"/>
+<path d="M150.0 110.0 L214.0 110.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M344.0 110.0 L408.0 110.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M538.0 110.0 L602.0 110.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M672.0 127.5 L672.0 235.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M672.0 285.0 L672.0 362.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M473.0 127.5 L473.0 235.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M430.0 128.0 L430.0 190.0 L279.0 190.0 L279.0 237.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="20" y="92.5" width="130" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="20" y1="119.5" x2="150" y2="119.5" stroke="#363c46" stroke-width="1"/>
+<text x="85.0" y="111.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">User</text>
+<rect x="214" y="92.5" width="130" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="214" y1="119.5" x2="344" y2="119.5" stroke="#363c46" stroke-width="1"/>
+<text x="279.0" y="111.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">BrowserUI</text>
+<rect x="408" y="92.5" width="130" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="408" y1="119.5" x2="538" y2="119.5" stroke="#363c46" stroke-width="1"/>
+<text x="473.0" y="111.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">UIController</text>
+<rect x="602" y="92.5" width="140" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="602" y1="119.5" x2="742" y2="119.5" stroke="#363c46" stroke-width="1"/>
+<text x="672.0" y="111.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">SpeechCore</text>
+<rect x="214" y="242.5" width="130" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="214" y1="269.5" x2="344" y2="269.5" stroke="#363c46" stroke-width="1"/>
+<text x="279.0" y="261.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">LocalStorage</text>
+<rect x="408" y="235.0" width="130" height="50.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="408" y1="277.0" x2="538" y2="277.0" stroke="#363c46" stroke-width="1"/>
+<text x="473.0" y="253.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">SpeechRecognition</text>
+<text x="473.0" y="267.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">API</text>
+<rect x="602" y="235.0" width="140" height="50.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="602" y1="277.0" x2="742" y2="277.0" stroke="#363c46" stroke-width="1"/>
+<text x="672.0" y="252.8" font-size="14.7" font-weight="700" text-anchor="middle" fill="#f3f4f6">SpeechSynthesis</text>
+<text x="672.0" y="269.5" font-size="14.7" font-weight="700" text-anchor="middle" fill="#f3f4f6">API</text>
+<rect x="602" y="362.5" width="140" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="602" y1="389.5" x2="742" y2="389.5" stroke="#363c46" stroke-width="1"/>
+<text x="672.0" y="381.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">DeviceVoices</text>
+<rect x="150.1" y="92.0" width="63.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="182.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">interacts</text>
+<rect x="353.4" y="92.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="376.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">events</text>
+<rect x="553.6" y="92.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="570.0" y="103.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">play</text>
+<rect x="678.0" y="174.2" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="681.0" y="185.2" font-size="11.5" text-anchor="start" fill="#aab0ba">reads aloud</text>
+<rect x="678.0" y="316.8" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="681.0" y="327.8" font-size="11.5" text-anchor="start" fill="#aab0ba">uses</text>
+<rect x="479.0" y="174.2" width="63.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="482.0" y="185.2" font-size="11.5" text-anchor="start" fill="#aab0ba">dictation</text>
+<rect x="330.5" y="173.0" width="39.0" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="350.0" y="184.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">saves</text>
+</svg>
