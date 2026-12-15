@@ -1,1 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440"><rect x="0" y="0" width="800" height="440" rx="0" fill="#e9e2fa" stroke="none"/><circle cx="665" cy="65" r="230" fill="#ddd1fc" stroke="none" stroke-width="1"/><circle cx="60" cy="460" r="205" fill="#dfd4fb" stroke="none" stroke-width="1"/><text x="57" y="177" font-family="Arial,sans-serif" font-size="65" fill="#382168" font-weight="700" letter-spacing="-3">gitstack</text><text x="60" y="218" font-family="Arial,sans-serif" font-size="17" fill="#6b518c" font-weight="400" letter-spacing="0">learn. commit. collaborate.</text><g fill="none" stroke="#8b67dc" stroke-width="5" stroke-linecap="round"><path d="M470 125v186h184M470 231c0-47 105 5 105-52v-28M470 274c0-31 156 9 156-24v-14"/></g><circle cx="470" cy="125" r="15" fill="#f7f2ff" stroke="#6541d8" stroke-width="5"/><circle cx="470" cy="231" r="15" fill="#f7f2ff" stroke="#6541d8" stroke-width="5"/><circle cx="470" cy="311" r="15" fill="#f7f2ff" stroke="#6541d8" stroke-width="5"/><circle cx="575" cy="151" r="15" fill="#f7f2ff" stroke="#8e6dcb" stroke-width="5"/><circle cx="626" cy="236" r="15" fill="#f7f2ff" stroke="#9d85d0" stroke-width="5"/><circle cx="654" cy="311" r="15" fill="#f7f2ff" stroke="#50a877" stroke-width="5"/><rect x="552" y="99" width="144" height="34" rx="8" fill="#f9f5ff" stroke="none"/><text x="568" y="122" font-family="Arial,sans-serif" font-size="12" fill="#5b4181" font-weight="400" letter-spacing="0">feature / learning</text><rect x="513" y="334" width="161" height="35" rx="8" fill="#f9f5ff" stroke="none"/><text x="530" y="357" font-family="Arial,sans-serif" font-size="11" fill="#5b4181" font-weight="400" letter-spacing="0">main → collaboration</text><text x="60" y="362" font-family="Arial,sans-serif" font-size="10" fill="#796394" font-weight="400" letter-spacing="1.5">REAL GIT. REAL TEAMWORK.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 400" width="800" height="400" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>GitStack architecture</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c8ccd2" stroke-width="1.5"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="14" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+</defs>
+<rect width="800" height="440" fill="#0e1218"/>
+<path d="M162.0 82.0 L224.0 82.0 L224.0 151.0 L240.0 151.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M162.0 152.0 L216.0 152.0 L216.0 249.0 L240.0 249.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M340.0 146.0 L430.0 146.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M340.0 249.0 L384.0 249.0 L384.0 384.0 L424.0 384.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M534.0 109.0 L550.0 109.0 L550.0 84.0 L664.0 84.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M534.0 146.0 L558.0 146.0 L558.0 178.0 L664.0 178.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M534.0 183.0 L550.0 183.0 L550.0 277.0 L664.0 277.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M546.0 384.0 L648.0 384.0 L648.0 315.0 L664.0 315.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M28 308 L28 169.5" stroke="#c8ccd2" stroke-width="1.4" fill="none" marker-end="url(#tri)"/>
+<path d="M28 220 L38 220" stroke="#c8ccd2" stroke-width="1.4" fill="none"/>
+<path d="M28 264 L38 264" stroke="#c8ccd2" stroke-width="1.4" fill="none"/>
+<path d="M28 308 L38 308" stroke="#c8ccd2" stroke-width="1.4" fill="none"/>
+<rect x="12" y="64.5" width="150" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="12" y1="91.5" x2="162" y2="91.5" stroke="#363c46" stroke-width="1"/>
+<text x="87.0" y="83.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Instructor</text>
+<rect x="12" y="134.5" width="150" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="12" y1="161.5" x2="162" y2="161.5" stroke="#363c46" stroke-width="1"/>
+<text x="87.0" y="153.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Student</text>
+<rect x="38" y="202.5" width="124" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="38" y1="229.5" x2="162" y2="229.5" stroke="#363c46" stroke-width="1"/>
+<text x="100.0" y="220.2" font-size="12.1" font-weight="700" text-anchor="middle" fill="#f3f4f6">FeatureDeveloper</text>
+<rect x="38" y="246.5" width="124" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="38" y1="273.5" x2="162" y2="273.5" stroke="#363c46" stroke-width="1"/>
+<text x="100.0" y="265.2" font-size="14.8" font-weight="700" text-anchor="middle" fill="#f3f4f6">TestDeveloper</text>
+<rect x="38" y="290.5" width="124" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="38" y1="317.5" x2="162" y2="317.5" stroke="#363c46" stroke-width="1"/>
+<text x="100.0" y="309.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">CodeReviewer</text>
+<rect x="240" y="140.0" width="100" height="120.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="240" y1="167.0" x2="340" y2="167.0" stroke="#363c46" stroke-width="1"/>
+<text x="290.0" y="158.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">WebClient</text>
+<rect x="430" y="98.0" width="104" height="96.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="430" y1="125.0" x2="534" y2="125.0" stroke="#363c46" stroke-width="1"/>
+<text x="482.0" y="116.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">ExpressAPI</text>
+<rect x="424" y="366.5" width="122" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="424" y1="393.5" x2="546" y2="393.5" stroke="#363c46" stroke-width="1"/>
+<text x="485.0" y="384.4" font-size="12.6" font-weight="700" text-anchor="middle" fill="#f3f4f6">TerminalGateway</text>
+<rect x="664" y="66.5" width="122" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="664" y1="93.5" x2="786" y2="93.5" stroke="#363c46" stroke-width="1"/>
+<text x="725.0" y="85.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">PostgreSQL</text>
+<rect x="664" y="160.5" width="122" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="664" y1="187.5" x2="786" y2="187.5" stroke="#363c46" stroke-width="1"/>
+<text x="725.0" y="179.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Gitea</text>
+<rect x="664" y="266.0" width="122" height="60.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="664" y1="293.0" x2="786" y2="293.0" stroke="#363c46" stroke-width="1"/>
+<text x="725.0" y="284.6" font-size="14.6" font-weight="700" text-anchor="middle" fill="#f3f4f6">DockerSandbox</text>
+<rect x="165.0" y="65.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="168.0" y="76.0" font-size="11.5" text-anchor="start" fill="#aab0ba">uses</text>
+<rect x="165.0" y="135.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="168.0" y="146.0" font-size="11.5" text-anchor="start" fill="#aab0ba">uses</text>
+<rect x="346.8" y="128.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="385.0" y="139.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">REST (HTTP)</text>
+<rect x="389.0" y="311.0" width="63.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="392.0" y="322.0" font-size="11.5" text-anchor="start" fill="#aab0ba">WebSocket</text>
+<rect x="584.4" y="67.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="607.0" y="78.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">Prisma</text>
+<rect x="563.5" y="161.0" width="94.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="611.0" y="172.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">REST + webhook</text>
+<rect x="565.7" y="260.0" width="82.5" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="607.0" y="271.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">prepare repo</text>
+<rect x="549.0" y="367.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="552.0" y="378.0" font-size="11.5" text-anchor="start" fill="#aab0ba">PTY session</text>
+<rect x="36.0" y="173.5" width="63.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="39.0" y="184.5" font-size="11.5" text-anchor="start" fill="#aab0ba">team role</text>
+</svg>

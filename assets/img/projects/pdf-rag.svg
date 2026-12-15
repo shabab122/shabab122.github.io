@@ -1,1 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440"><rect x="0" y="0" width="800" height="440" rx="0" fill="#e0ecf1" stroke="none"/><circle cx="749" cy="19" r="216" fill="#ccdfeb" stroke="none" stroke-width="1"/><circle cx="21" cy="445" r="236" fill="#d1e4ee" stroke="none" stroke-width="1"/><text x="55" y="150" font-family="Arial,sans-serif" font-size="47" fill="#274251" font-weight="700" letter-spacing="-2">PDF → answers</text><text x="58" y="188" font-family="Arial,sans-serif" font-size="16" fill="#58778c" font-weight="400" letter-spacing="0">Your notes. A smarter study flow.</text><rect x="100" y="237" width="154" height="128" rx="10" fill="#bcd1df" stroke="none"/><rect x="85" y="220" width="154" height="128" rx="10" fill="#fff" stroke="none"/><rect x="101" y="236" width="36" height="25" rx="5" fill="#e9f1f6" stroke="none"/><text x="109" y="253" font-family="Arial,sans-serif" font-size="10" fill="#3d6681" font-weight="700" letter-spacing="0">PDF</text><rect x="101" y="277" width="114" height="4" rx="2" fill="#d7e3e9" stroke="none"/><rect x="101" y="293" width="93" height="4" rx="2" fill="#d7e3e9" stroke="none"/><rect x="101" y="309" width="109" height="4" rx="2" fill="#d7e3e9" stroke="none"/><rect x="101" y="325" width="74" height="4" rx="2" fill="#d7e3e9" stroke="none"/><path d="M270 287h69m-11-10 11 10-11 10" fill="none" stroke="#6488a0" stroke-width="3" stroke-linecap="round"/><rect x="377" y="228" width="355" height="135" rx="13" fill="#24465d" stroke="none"/><text x="399" y="258" font-family="Arial,sans-serif" font-size="18" fill="#f6fbff" font-weight="700" letter-spacing="0">Ask. Retrieve. Understand.</text><rect x="399" y="278" width="278" height="4" rx="2" fill="#7493a8" stroke="none"/><rect x="399" y="294" width="244" height="4" rx="2" fill="#7493a8" stroke="none"/><rect x="399" y="310" width="267" height="4" rx="2" fill="#7493a8" stroke="none"/><rect x="399" y="327" width="118" height="21" rx="5" fill="#395e73" stroke="none"/><text x="410" y="341" font-family="Arial,sans-serif" font-size="10" fill="#d9edf9" font-weight="400" letter-spacing="0">sources &amp; pages</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 400" width="800" height="400" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>PDF RAG Study Assistant architecture</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c8ccd2" stroke-width="1.5"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="14" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+</defs>
+<rect width="800" height="440" fill="#0e1218"/>
+<path d="M100.0 226.0 L148.0 226.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M256.0 172.0 L272.0 172.0 L272.0 110.0 L344.0 110.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M256.0 280.0 L272.0 280.0 L272.0 300.0 L344.0 300.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M472.0 103.5 L488.0 103.5 L488.0 74.0 L528.0 74.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M472.0 110.0 L496.0 110.0 L496.0 128.0 L528.0 128.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M472.0 116.5 L488.0 116.5 L488.0 199.5 L528.0 199.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M472.0 293.5 L512.0 293.5 L512.0 212.5 L528.0 212.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M472.0 306.5 L488.0 306.5 L488.0 340.0 L528.0 340.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M644.0 340.0 L692.0 340.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="14" y="208.5" width="86" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="235.5" x2="100" y2="235.5" stroke="#363c46" stroke-width="1"/>
+<text x="57.0" y="227.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">User</text>
+<rect x="148" y="161.0" width="108" height="130.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="148" y1="203.0" x2="256" y2="203.0" stroke="#363c46" stroke-width="1"/>
+<text x="202.0" y="178.9" font-size="13.7" font-weight="700" text-anchor="middle" fill="#f3f4f6">Streamlit UI</text>
+<text x="202.0" y="194.7" font-size="13.7" font-weight="700" text-anchor="middle" fill="#f3f4f6">&amp; CLI</text>
+<rect x="344" y="92.5" width="128" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="344" y1="119.5" x2="472" y2="119.5" stroke="#363c46" stroke-width="1"/>
+<text x="408.0" y="111.0" font-size="14.3" font-weight="700" text-anchor="middle" fill="#f3f4f6">EmbeddingStore</text>
+<rect x="344" y="282.5" width="128" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="344" y1="309.5" x2="472" y2="309.5" stroke="#363c46" stroke-width="1"/>
+<text x="408.0" y="301.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Retrieval</text>
+<rect x="528" y="56.5" width="116" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="528" y1="83.5" x2="644" y2="83.5" stroke="#363c46" stroke-width="1"/>
+<text x="586.0" y="75.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">PDFReader</text>
+<rect x="528" y="110.5" width="116" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="528" y1="137.5" x2="644" y2="137.5" stroke="#363c46" stroke-width="1"/>
+<text x="586.0" y="129.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Chunker</text>
+<rect x="528" y="188.5" width="116" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="528" y1="215.5" x2="644" y2="215.5" stroke="#363c46" stroke-width="1"/>
+<text x="586.0" y="207.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">ChromaDB</text>
+<rect x="528" y="322.5" width="116" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="528" y1="349.5" x2="644" y2="349.5" stroke="#363c46" stroke-width="1"/>
+<text x="586.0" y="340.2" font-size="11.9" font-weight="700" text-anchor="middle" fill="#f3f4f6">AnswerGenerator</text>
+<rect x="692" y="322.5" width="94" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="692" y1="349.5" x2="786" y2="349.5" stroke="#363c46" stroke-width="1"/>
+<text x="739.0" y="341.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">GroqLLM</text>
+<rect x="110.7" y="208.0" width="26.6" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="124.0" y="219.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">ask</text>
+<rect x="288.5" y="93.0" width="39.0" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="308.0" y="104.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">index</text>
+<rect x="279.2" y="283.0" width="57.7" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="308.0" y="294.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">question</text>
+<rect x="491.6" y="57.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="508.0" y="68.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">text</text>
+<rect x="489.4" y="111.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="512.0" y="122.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">chunks</text>
+<rect x="485.4" y="182.5" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="508.0" y="193.5" font-size="11.5" text-anchor="middle" fill="#aab0ba">stores</text>
+<rect x="475.0" y="276.5" width="39.0" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="478.0" y="287.5" font-size="11.5" text-anchor="start" fill="#aab0ba">query</text>
+<rect x="485.4" y="323.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="508.0" y="334.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">chunks</text>
+<rect x="645.4" y="322.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="668.0" y="333.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">prompt</text>
+</svg>

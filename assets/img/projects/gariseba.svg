@@ -1,10 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
-<rect width="800" height="440" fill="#deede8"/><circle cx="720" cy="20" r="240" fill="#c8e1d6"/><circle cx="25" cy="470" r="210" fill="#cfe5dc"/>
-<text x="55" y="181" font-family="Arial,sans-serif" font-size="55" font-weight="700" letter-spacing="-2" fill="#194b3c">gariseba</text>
-<text x="59" y="221" font-family="Arial,sans-serif" font-size="18" fill="#487565">request. track. get moving.</text>
-<g fill="none" stroke="#5d9b82" stroke-width="4" stroke-linecap="round"><path d="M485 311h60c75 0 40-137 128-137h29" stroke-dasharray="9 12"/></g>
-<g transform="translate(459 210)"><path d="m18 45 18-39h111l28 39 15 9v49H0V57z" fill="#f4faf7" stroke="#397b5c" stroke-width="4"/><path d="M43 16h94l21 32H29z" fill="#a9d3c1"/>
-<circle cx="35" cy="104" r="19" fill="#275a46"/><circle cx="158" cy="104" r="19" fill="#275a46"/><circle cx="35" cy="104" r="8" fill="#e4f1e9"/><circle cx="158" cy="104" r="8" fill="#e4f1e9"/></g>
-<path d="M690 98c-25 0-45 19-45 44 0 32 45 67 45 67s45-35 45-67c0-25-20-44-45-44z" fill="#efb25c" stroke="#bc8b3f" stroke-width="3"/><circle cx="690" cy="142" r="14" fill="#fff7e8"/>
-<text x="59" y="361" font-family="Arial,sans-serif" font-size="12" fill="#487565">REACT / TAILWIND / EXPRESS / MONGODB</text></svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 400" width="800" height="400" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>GariSeba architecture</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c8ccd2" stroke-width="1.5"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="14" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+</defs>
+<rect width="800" height="440" fill="#0e1218"/>
+<path d="M31.7 118.5 L31.7 89.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M31.7 316.5 L31.7 287.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M31.7 380.5 L31.7 351.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#tri)"/>
+<path d="M132.0 72.0 L246.0 72.0 L246.0 180.0 L262.0 180.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M132.0 207.0 L262.0 207.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M132.0 270.0 L230.0 270.0 L230.0 234.0 L262.0 234.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M132.0 334.0 L238.0 334.0 L238.0 261.0 L262.0 261.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M132.0 398.0 L246.0 398.0 L246.0 288.0 L262.0 288.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M362.0 234.0 L452.0 234.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M552.0 180.0 L568.0 180.0 L568.0 90.0 L672.0 90.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M552.0 207.0 L576.0 207.0 L576.0 162.0 L672.0 162.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M552.0 234.0 L672.0 234.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M552.0 261.0 L576.0 261.0 L576.0 306.0 L672.0 306.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M552.0 288.0 L568.0 288.0 L568.0 378.0 L672.0 378.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="14" y="54.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="81.5" x2="132" y2="81.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="73.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Customer</text>
+<rect x="14" y="118.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="145.5" x2="132" y2="145.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="136.3" font-size="12.2" font-weight="700" text-anchor="middle" fill="#f3f4f6">CustomerAccount</text>
+<rect x="14" y="186.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="213.5" x2="132" y2="213.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="205.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Technician</text>
+<rect x="14" y="252.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="279.5" x2="132" y2="279.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="271.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Viewer</text>
+<rect x="14" y="316.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="343.5" x2="132" y2="343.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="335.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Dispatcher</text>
+<rect x="14" y="380.5" width="118" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="407.5" x2="132" y2="407.5" stroke="#363c46" stroke-width="1"/>
+<text x="73.0" y="399.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Owner</text>
+<rect x="262" y="169.0" width="100" height="130.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="262" y1="196.0" x2="362" y2="196.0" stroke="#363c46" stroke-width="1"/>
+<text x="312.0" y="187.3" font-size="13.7" font-weight="700" text-anchor="middle" fill="#f3f4f6">ReactClient</text>
+<rect x="452" y="169.0" width="100" height="130.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="452" y1="196.0" x2="552" y2="196.0" stroke="#363c46" stroke-width="1"/>
+<text x="502.0" y="187.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">ExpressAPI</text>
+<rect x="672" y="72.5" width="114" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="672" y1="99.5" x2="786" y2="99.5" stroke="#363c46" stroke-width="1"/>
+<text x="729.0" y="91.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">MongoDB</text>
+<rect x="672" y="144.5" width="114" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="672" y1="171.5" x2="786" y2="171.5" stroke="#363c46" stroke-width="1"/>
+<text x="729.0" y="163.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">AIProvider</text>
+<rect x="672" y="216.5" width="114" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="672" y1="243.5" x2="786" y2="243.5" stroke="#363c46" stroke-width="1"/>
+<text x="729.0" y="235.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">ResendEmail</text>
+<rect x="672" y="288.5" width="114" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="672" y1="315.5" x2="786" y2="315.5" stroke="#363c46" stroke-width="1"/>
+<text x="729.0" y="307.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">TwilioSMS</text>
+<rect x="672" y="360.5" width="114" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="672" y1="387.5" x2="786" y2="387.5" stroke="#363c46" stroke-width="1"/>
+<text x="729.0" y="379.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">ClamAV</text>
+<rect x="37.7" y="97.0" width="107.4" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="40.7" y="108.0" font-size="11.5" text-anchor="start" fill="#aab0ba">optional sign-in</text>
+<rect x="37.7" y="295.0" width="107.4" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="40.7" y="306.0" font-size="11.5" text-anchor="start" fill="#aab0ba">adds edit rights</text>
+<rect x="37.7" y="359.0" width="113.6" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="40.7" y="370.0" font-size="11.5" text-anchor="start" fill="#aab0ba">adds owner rights</text>
+<rect x="135.0" y="55.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="138.0" y="66.0" font-size="11.5" text-anchor="start" fill="#aab0ba">uses</text>
+<rect x="158.8" y="189.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="197.0" y="200.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">staff login</text>
+<rect x="135.0" y="253.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="138.0" y="264.0" font-size="11.5" text-anchor="start" fill="#aab0ba">staff login</text>
+<rect x="135.0" y="317.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="138.0" y="328.0" font-size="11.5" text-anchor="start" fill="#aab0ba">staff login</text>
+<rect x="135.0" y="381.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="138.0" y="392.0" font-size="11.5" text-anchor="start" fill="#aab0ba">staff login</text>
+<rect x="365.7" y="216.0" width="82.5" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="407.0" y="227.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">HTTPS + CSRF</text>
+<rect x="581.8" y="73.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="620.0" y="84.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">stores data</text>
+<rect x="585.8" y="145.0" width="76.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="624.0" y="156.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">optional AI</text>
+<rect x="564.5" y="216.0" width="94.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="612.0" y="227.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">optional email</text>
+<rect x="582.7" y="289.0" width="82.5" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="624.0" y="300.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">optional SMS</text>
+<rect x="575.6" y="361.0" width="88.7" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="620.0" y="372.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">optional scan</text>
+</svg>

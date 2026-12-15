@@ -1,1 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440"><rect x="0" y="0" width="800" height="440" rx="0" fill="#191931" stroke="none"/><circle cx="697" cy="428" r="230" fill="#222148" stroke="none" stroke-width="1"/><text x="59" y="169" font-family="Arial,sans-serif" font-size="51" fill="#f4cf5a" font-weight="700" letter-spacing="-1">PAC-MAN</text><text x="62" y="210" font-family="Arial,sans-serif" font-size="16" fill="#aaa7cc" font-weight="400" letter-spacing="2">AI PATHFINDING LAB</text><text x="62" y="346" font-family="Arial,sans-serif" font-size="10" fill="#a4a1c3" font-weight="400" letter-spacing="1">BFS / DFS / UCS / DIJKSTRA / A*</text><g fill="none" stroke="#7164bc" stroke-width="4" stroke-linejoin="round"><path d="M444 101h276v225H444Z"/><path d="M482 138h68v39h-30v75h78v38h81"/><path d="M589 138h94v39h-55v41h55v72M480 291v-39h-36"/><path d="M589 217v-40"/></g><circle cx="470" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="498" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="527" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="576" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="606" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="636" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="665" cy="120" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="700" cy="148" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="700" cy="177" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="701" cy="216" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="466" cy="195" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="466" cy="223" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="544" cy="218" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="572" cy="235" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><circle cx="607" cy="270" r="3" fill="#aaa0dc" stroke="none" stroke-width="1"/><path d="M601 216 579 237a29 29 0 1 1 0-42Z" fill="#f4cf5a"/><circle cx="565" cy="201" r="3" fill="#242033" stroke="none" stroke-width="1"/><path d="M636 233a18 18 0 0 1 36 0v23l-6-7-6 7-6-7-6 7-6-7-6 7Z" fill="#ba9eee"/><circle cx="647" cy="232" r="4" fill="white" stroke="none" stroke-width="1"/><circle cx="661" cy="232" r="4" fill="white" stroke="none" stroke-width="1"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 800 400" width="800" height="400" font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif">
+<title>Pac-Man AI architecture</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#c8ccd2" stroke-width="1.5"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="14" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="#0e1218" stroke="#c8ccd2" stroke-width="1.3"/></marker>
+</defs>
+<rect width="800" height="440" fill="#0e1218"/>
+<path d="M92.0 234.0 L140.0 234.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M240.0 234.0 L290.0 234.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M394.0 130.0 L410.0 130.0 L410.0 80.0 L490.0 80.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M394.0 182.0 L418.0 182.0 L418.0 152.0 L490.0 152.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M394.0 234.0 L426.0 234.0 L426.0 224.0 L490.0 224.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M394.0 286.0 L418.0 286.0 L418.0 304.0 L490.0 304.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M394.0 338.0 L410.0 338.0 L410.0 378.0 L490.0 378.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M598.0 80.0 L676.0 80.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M731.0 97.5 L731.0 134.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M676.0 224.0 L598.0 224.0" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M598.0 304.0 L660.0 304.0 L660.0 333.5 L676.0 333.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M598.0 378.0 L660.0 378.0 L660.0 346.5 L676.0 346.5" fill="none" stroke="#c8ccd2" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="14" y="216.5" width="78" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="14" y1="243.5" x2="92" y2="243.5" stroke="#363c46" stroke-width="1"/>
+<text x="53.0" y="235.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Player</text>
+<rect x="140" y="216.5" width="100" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="140" y1="243.5" x2="240" y2="243.5" stroke="#363c46" stroke-width="1"/>
+<text x="190.0" y="235.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">PygameUI</text>
+<rect x="290" y="119.0" width="104" height="230.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="290" y1="146.0" x2="394" y2="146.0" stroke="#363c46" stroke-width="1"/>
+<text x="342.0" y="137.5" font-size="14.4" font-weight="700" text-anchor="middle" fill="#f3f4f6">GameSession</text>
+<rect x="490" y="62.5" width="108" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="490" y1="89.5" x2="598" y2="89.5" stroke="#363c46" stroke-width="1"/>
+<text x="544.0" y="81.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">PacManAI</text>
+<rect x="490" y="134.5" width="108" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="490" y1="161.5" x2="598" y2="161.5" stroke="#363c46" stroke-width="1"/>
+<text x="544.0" y="153.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Ghost</text>
+<rect x="490" y="206.5" width="108" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="490" y1="233.5" x2="598" y2="233.5" stroke="#363c46" stroke-width="1"/>
+<text x="544.0" y="225.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Maze</text>
+<rect x="490" y="279.0" width="108" height="50.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="490" y1="321.0" x2="598" y2="321.0" stroke="#363c46" stroke-width="1"/>
+<text x="544.0" y="296.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Experiment</text>
+<text x="544.0" y="313.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Runner</text>
+<rect x="490" y="353.0" width="108" height="50.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="490" y1="395.0" x2="598" y2="395.0" stroke="#363c46" stroke-width="1"/>
+<text x="544.0" y="370.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Replay</text>
+<text x="544.0" y="387.8" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Recorder</text>
+<rect x="676" y="62.5" width="110" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="676" y1="89.5" x2="786" y2="89.5" stroke="#363c46" stroke-width="1"/>
+<text x="731.0" y="81.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Planner</text>
+<rect x="676" y="134.5" width="110" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="676" y1="161.5" x2="786" y2="161.5" stroke="#363c46" stroke-width="1"/>
+<text x="731.0" y="151.7" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f3f4f6">SearchAlgorithms</text>
+<rect x="676" y="206.5" width="110" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="676" y1="233.5" x2="786" y2="233.5" stroke="#363c46" stroke-width="1"/>
+<text x="731.0" y="225.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">MapStudio</text>
+<rect x="676" y="322.5" width="110" height="35.0" rx="2" fill="#1f242c" stroke="#5d636d" stroke-width="1.3"/>
+<line x1="676" y1="349.5" x2="786" y2="349.5" stroke="#363c46" stroke-width="1"/>
+<text x="731.0" y="341.2" font-size="15.0" font-weight="700" text-anchor="middle" fill="#f3f4f6">Exporter</text>
+<rect x="96.5" y="216.0" width="39.0" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="116.0" y="227.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">input</text>
+<rect x="242.4" y="216.0" width="45.3" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="265.0" y="227.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">drives</text>
+<rect x="421.2" y="63.0" width="57.7" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="450.0" y="74.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">controls</text>
+<rect x="425.2" y="135.0" width="57.7" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="454.0" y="146.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">controls</text>
+<rect x="441.6" y="207.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="458.0" y="218.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">uses</text>
+<rect x="418.9" y="287.0" width="70.1" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="454.0" y="298.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">benchmarks</text>
+<rect x="424.3" y="361.0" width="51.5" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="450.0" y="372.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">records</text>
+<rect x="602.0" y="62.0" width="70.1" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="637.0" y="73.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">asks route</text>
+<rect x="737.0" y="109.0" width="32.8" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="740.0" y="120.0" font-size="11.5" text-anchor="start" fill="#aab0ba">runs</text>
+<rect x="605.1" y="206.0" width="63.9" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="637.0" y="217.0" font-size="11.5" text-anchor="middle" fill="#aab0ba">saves map</text>
+<rect x="601.0" y="287.0" width="51.5" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="604.0" y="298.0" font-size="11.5" text-anchor="start" fill="#aab0ba">results</text>
+<rect x="601.0" y="361.0" width="57.7" height="15" fill="#0e1218" opacity="0.92"/>
+<text x="604.0" y="372.0" font-size="11.5" text-anchor="start" fill="#aab0ba">timeline</text>
+</svg>
